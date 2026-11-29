@@ -590,6 +590,11 @@ var PRODUCTS = {
         description:"Сумка Prada Bonnie Soft Lux Leather Handbag. Матеріал — теляча шкіра. Повний комплект.",
         added:"2026-10-12",
         specs:{"Розмір":"30 см","Матеріал":"теляча шкіра","Комплект":"Повний комплект"} },
+    "П-2": { dept:"bags", category:"Сумки", brand:"Prada", name:"Bonnie Soft Lux Leather Handbag", price:"6200 грн", code:"0203",
+        images:["content/watermarked/П 2-1.jpg"], video:null,
+        description:"Сумка Prada Bonnie Soft Lux. Матеріал — шкіра. Розмір — 30 см. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-11-29",
+        specs:{"Розмір":"30 см","Матеріал":"Шкіра","Фурнітура":"Уточнювати у менеджера"} },
 
     "Бв-1": { dept:"bags", category:"Сумки", brand:"Bottega Veneta", name:"Bang Bang Bag in Brown", price:"4400 грн", code:"7374",
         images:["content/watermarked/Бв 1-1.jpg","content/watermarked/Бв 1-2.jpg","content/watermarked/Бв 1-3.jpg"], video:null,
