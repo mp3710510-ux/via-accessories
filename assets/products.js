@@ -176,6 +176,11 @@ var PRODUCTS = {
         description:"Сумка Louis Vuitton Pochette Métis East West Monogram Reverse. Матеріал — шкіра. Розмір — 21/14. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-11-29",
         specs:{"Розмір":"21/14","Матеріал":"Шкіра","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+    "Лв-23": { dept:"bags", category:"Сумки", brand:"Louis Vuitton", name:"Speedy Bandouliete 20 Bordo Leather", price:"4800 грн", code:"7444",
+        images:["content/watermarked/Лв 23-1.jpg"], video:null,
+        description:"Новинка. Сумка Louis Vuitton Speedy Bandouliete 20. Матеріал — шкіра. Розмір — 20х14. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-11-29",
+        specs:{"Розмір":"20х14","Матеріал":"Шкіра","Колір":"Bordo","Фурнітура":"Уточнювати у менеджера"} },
 
     "Бл-1": { dept:"bags", category:"Сумки", brand:"Balenciaga", name:"Le City Suede Bag Chocolate Brown", price:"6800 грн", code:"3871",
         images:["content/watermarked/Бл 1-1.jpg","content/watermarked/Бл 1-2.jpg","content/watermarked/Бл 1-3.jpg"], video:"content/watermarked/Бл 1-4.mp4",
