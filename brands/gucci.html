@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gucci — аксесуари | via.accessories</title>
-<meta name="description" content="Gucci — аксесуари. Доставка по Україні та Європі.">
+<title>Gucci — окуляри та аксесуари | via.accessories</title>
+<meta name="description" content="Gucci — окуляри та аксесуари. Доставка по Україні та Європі.">
 <link rel="canonical" href="https://via-accessories.com.ua/brands/gucci.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="via.accessories">
 <meta property="og:locale" content="uk_UA">
-<meta property="og:title" content="Gucci — аксесуари | via.accessories">
-<meta property="og:description" content="Gucci — аксесуари. Доставка по Україні та Європі.">
+<meta property="og:title" content="Gucci — окуляри та аксесуари | via.accessories">
+<meta property="og:description" content="Gucci — окуляри та аксесуари. Доставка по Україні та Європі.">
 <meta property="og:url" content="https://via-accessories.com.ua/brands/gucci.html">
 <meta property="og:image" content="https://via-accessories.com.ua/content/watermarked/%D0%93%D1%87%201-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -147,12 +147,17 @@
 <span class="current">Gucci</span>
 </div>
 <h1>Gucci</h1>
-<div class="subtitle">Аксесуари</div>
+<div class="subtitle">Окуляри та аксесуари</div>
 <div class="delivery-line">Доставка по Україні та Європі</div>
 </div>
 
 <div class="grid-wrapper">
 <div class="filter-root" data-filter-root data-facets="price,color">
+<nav class="dept-filter" aria-label="Відділи">
+<a href="#" class="active" data-filter="">Усі</a>
+<a href="#aksesuary" data-filter="aksesuary">Аксесуари</a>
+<a href="#okuliary" data-filter="okuliary">Окуляри</a>
+</nav>
 <section class="dept-section" id="aksesuary">
 <h2>Аксесуари</h2>
 <div class="grid">
@@ -161,6 +166,35 @@
 </div>
 <div class="dept-more"><a href="../category/aksesuary/gucci.html">Дивитись усі аксесуари Gucci</a></div>
 </section>
+<section class="dept-section" id="okuliary">
+<h2>Окуляри</h2>
+<div class="grid">
+<div class="card" data-price="3600" data-brand="gucci" data-brand-name="Gucci" data-color="" data-color-name="" data-added="2026-11-26" data-name="Окуляри"><a href="../products/gucci-430.html" style="display:block;text-decoration:none;color:inherit;"><div class="card-image"><picture><source type="image/webp" srcset="../content/optimized/%D0%93%D1%87%203-1-240.webp 240w, ../content/optimized/%D0%93%D1%87%203-1-480.webp 480w, ../content/optimized/%D0%93%D1%87%203-1-800.webp 800w, ../content/optimized/%D0%93%D1%87%203-1-900.webp 900w" sizes="(max-width:500px) 100vw, (max-width:900px) 50vw, 25vw"><img src="../content/watermarked/%D0%93%D1%87%203-1.jpg" width="900" height="1600" alt="Gucci Окуляри" loading="lazy" decoding="async"></picture></div></a><div class="card-caption"><a href="../products/gucci-430.html" style="text-decoration:none;color:inherit;"><div class="name">Окуляри</div><div class="price">3600 грн</div><div class="code">430</div></a><button class="add-to-cart" type="button" data-id="Гч-3">У кошик</button></div></div>
+</div>
+<div class="dept-more"><a href="../category/okuliary/gucci.html">Дивитись усі окуляри Gucci</a></div>
+</section>
+<script>
+/* Перемикачі відділів на сторінці бренду. Без JS видно всі секції, а перемикачі — звичайні якорі. */
+(function () {
+    var bar = document.querySelector('.dept-filter');
+    if (!bar) return;
+    var links = bar.querySelectorAll('a'), secs = document.querySelectorAll('.dept-section');
+    function apply(f) {
+        for (var i = 0; i < links.length; i++) links[i].classList.toggle('active', links[i].getAttribute('data-filter') === f);
+        for (var j = 0; j < secs.length; j++) secs[j].hidden = !!f && secs[j].id !== f;
+    }
+    bar.addEventListener('click', function (e) {
+        var a = e.target.closest('a');
+        if (!a) return;
+        e.preventDefault();
+        var f = a.getAttribute('data-filter');
+        apply(f);
+        history.replaceState(null, '', f ? '#' + f : location.pathname + location.search);
+    });
+    var h = location.hash.slice(1);
+    if (h && document.getElementById(h) && bar.querySelector('[data-filter="' + h + '"]')) apply(h);
+})();
+</script>
 </div>
 </div>
 
@@ -215,7 +249,7 @@
 </div>
 </footer>
 <script>
-var LIST_ITEMS = {"Гч-1": {"id": "Гч-1", "name": "Двосторонній палантин/шарф", "price": "2800 грн", "code": "128", "priceNum": 2800, "img": "content/watermarked/Гч 1-1.jpg"}, "Гч-2": {"id": "Гч-2", "name": "Двосторонній палантин/шарф", "price": "2800 грн", "code": "129", "priceNum": 2800, "img": "content/watermarked/Гч 2-1.jpg"}};
+var LIST_ITEMS = {"Гч-3": {"id": "Гч-3", "name": "Окуляри", "price": "3600 грн", "code": "430", "priceNum": 3600, "img": "content/watermarked/Гч 3-1.jpg"}, "Гч-1": {"id": "Гч-1", "name": "Двосторонній палантин/шарф", "price": "2800 грн", "code": "128", "priceNum": 2800, "img": "content/watermarked/Гч 1-1.jpg"}, "Гч-2": {"id": "Гч-2", "name": "Двосторонній палантин/шарф", "price": "2800 грн", "code": "129", "priceNum": 2800, "img": "content/watermarked/Гч 2-1.jpg"}};
 
 /* Кнопка «У кошик» — як у каталозі. Шляхи до фото в LIST_ITEMS — від кореня сайту (cart.html лежить у корені). */
 var addBtns = document.querySelectorAll('.add-to-cart');
