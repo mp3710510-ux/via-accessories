@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Balenciaga — сумки та аксесуари | via.accessories</title>
-<meta name="description" content="Balenciaga — сумки та аксесуари. Доставка по Україні та Європі.">
+<title>Balenciaga — сумки, окуляри та аксесуари | via.accessories</title>
+<meta name="description" content="Balenciaga — сумки, окуляри та аксесуари. Доставка по Україні та Європі.">
 <link rel="canonical" href="https://via-accessories.com.ua/brands/balenciaga.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="via.accessories">
 <meta property="og:locale" content="uk_UA">
-<meta property="og:title" content="Balenciaga — сумки та аксесуари | via.accessories">
-<meta property="og:description" content="Balenciaga — сумки та аксесуари. Доставка по Україні та Європі.">
+<meta property="og:title" content="Balenciaga — сумки, окуляри та аксесуари | via.accessories">
+<meta property="og:description" content="Balenciaga — сумки, окуляри та аксесуари. Доставка по Україні та Європі.">
 <meta property="og:url" content="https://via-accessories.com.ua/brands/balenciaga.html">
 <meta property="og:image" content="https://via-accessories.com.ua/content/watermarked/%D0%91%D0%BB%201-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -147,12 +147,17 @@
 <span class="current">Balenciaga</span>
 </div>
 <h1>Balenciaga</h1>
-<div class="subtitle">Сумки та аксесуари</div>
+<div class="subtitle">Сумки, окуляри та аксесуари</div>
 <div class="delivery-line">Доставка по Україні та Європі</div>
 </div>
 
 <div class="grid-wrapper">
 <div class="filter-root" data-filter-root data-facets="price,color">
+<nav class="dept-filter" aria-label="Відділи">
+<a href="#" class="active" data-filter="">Усі</a>
+<a href="#sumky" data-filter="sumky">Сумки</a>
+<a href="#okuliary" data-filter="okuliary">Окуляри</a>
+</nav>
 <section class="dept-section" id="sumky">
 <h2>Сумки</h2>
 <div class="grid">
@@ -163,6 +168,35 @@
 </div>
 <div class="dept-more"><a href="../category/sumky/balenciaga.html">Дивитись усі сумки Balenciaga</a></div>
 </section>
+<section class="dept-section" id="okuliary">
+<h2>Окуляри</h2>
+<div class="grid">
+<div class="card" data-price="3500" data-brand="balenciaga" data-brand-name="Balenciaga" data-color="" data-color-name="" data-added="2026-11-29" data-name="Окуляри"><a href="../products/balenciaga-423.html" style="display:block;text-decoration:none;color:inherit;"><div class="card-image"><picture><source type="image/webp" srcset="../content/optimized/%D0%91%D0%BB%205-1-240.webp 240w, ../content/optimized/%D0%91%D0%BB%205-1-480.webp 480w, ../content/optimized/%D0%91%D0%BB%205-1-800.webp 800w, ../content/optimized/%D0%91%D0%BB%205-1-900.webp 900w" sizes="(max-width:500px) 100vw, (max-width:900px) 50vw, 25vw"><img src="../content/watermarked/%D0%91%D0%BB%205-1.jpg" width="900" height="1600" alt="Balenciaga Окуляри" loading="lazy" decoding="async"></picture></div></a><div class="card-caption"><a href="../products/balenciaga-423.html" style="text-decoration:none;color:inherit;"><div class="name">Окуляри</div><div class="price">3500 грн</div><div class="code">423</div></a><button class="add-to-cart" type="button" data-id="Бл-5">У кошик</button></div></div>
+</div>
+<div class="dept-more"><a href="../category/okuliary/balenciaga.html">Дивитись усі окуляри Balenciaga</a></div>
+</section>
+<script>
+/* Перемикачі відділів на сторінці бренду. Без JS видно всі секції, а перемикачі — звичайні якорі. */
+(function () {
+    var bar = document.querySelector('.dept-filter');
+    if (!bar) return;
+    var links = bar.querySelectorAll('a'), secs = document.querySelectorAll('.dept-section');
+    function apply(f) {
+        for (var i = 0; i < links.length; i++) links[i].classList.toggle('active', links[i].getAttribute('data-filter') === f);
+        for (var j = 0; j < secs.length; j++) secs[j].hidden = !!f && secs[j].id !== f;
+    }
+    bar.addEventListener('click', function (e) {
+        var a = e.target.closest('a');
+        if (!a) return;
+        e.preventDefault();
+        var f = a.getAttribute('data-filter');
+        apply(f);
+        history.replaceState(null, '', f ? '#' + f : location.pathname + location.search);
+    });
+    var h = location.hash.slice(1);
+    if (h && document.getElementById(h) && bar.querySelector('[data-filter="' + h + '"]')) apply(h);
+})();
+</script>
 </div>
 </div>
 
@@ -188,8 +222,8 @@
 <li><a href="../brands/hermes.html" data-brand="Hermès">Hermès</a></li>
 <li><a href="../brands/dior.html" data-brand="Dior">Dior</a></li>
 <li><a href="../brands/coach.html" data-brand="Coach">Coach</a></li>
-<li><a href="../brands/miu-miu.html" data-brand="Miu Miu">Miu Miu</a></li>
 <li><a href="../brands/balenciaga.html" data-brand="Balenciaga">Balenciaga</a></li>
+<li><a href="../brands/miu-miu.html" data-brand="Miu Miu">Miu Miu</a></li>
 <li><a href="../brands/dolce-gabbana.html" data-brand="Dolce &amp; Gabbana">Dolce &amp; Gabbana</a></li>
 <li><a href="../brands.html">Всі бренди</a></li>
 </ul>
@@ -217,7 +251,7 @@
 </div>
 </footer>
 <script>
-var LIST_ITEMS = {"Бл-1": {"id": "Бл-1", "name": "Le City Suede Bag Chocolate Brown", "price": "6800 грн", "code": "3871", "priceNum": 6800, "img": "content/watermarked/Бл 1-1.jpg"}, "Бл-2": {"id": "Бл-2", "name": "Le City Suede Bag Black", "price": "6800 грн", "code": "3870", "priceNum": 6800, "img": "content/watermarked/Бл 2-1.jpg"}, "Бл-3": {"id": "Бл-3", "name": "Le City Suede Bag White", "price": "6800 грн", "code": "3870W", "priceNum": 6800, "img": "content/watermarked/Бл 3-1.jpg"}, "Бл-4": {"id": "Бл-4", "name": "Le City Pink", "price": "6100 грн", "code": "3866", "priceNum": 6100, "img": "content/watermarked/Бл 4-1.jpg"}};
+var LIST_ITEMS = {"Бл-5": {"id": "Бл-5", "name": "Окуляри", "price": "3500 грн", "code": "423", "priceNum": 3500, "img": "content/watermarked/Бл 5-1.jpg"}, "Бл-1": {"id": "Бл-1", "name": "Le City Suede Bag Chocolate Brown", "price": "6800 грн", "code": "3871", "priceNum": 6800, "img": "content/watermarked/Бл 1-1.jpg"}, "Бл-2": {"id": "Бл-2", "name": "Le City Suede Bag Black", "price": "6800 грн", "code": "3870", "priceNum": 6800, "img": "content/watermarked/Бл 2-1.jpg"}, "Бл-3": {"id": "Бл-3", "name": "Le City Suede Bag White", "price": "6800 грн", "code": "3870W", "priceNum": 6800, "img": "content/watermarked/Бл 3-1.jpg"}, "Бл-4": {"id": "Бл-4", "name": "Le City Pink", "price": "6100 грн", "code": "3866", "priceNum": 6100, "img": "content/watermarked/Бл 4-1.jpg"}};
 
 /* Кнопка «У кошик» — як у каталозі. Шляхи до фото в LIST_ITEMS — від кореня сайту (cart.html лежить у корені). */
 var addBtns = document.querySelectorAll('.add-to-cart');

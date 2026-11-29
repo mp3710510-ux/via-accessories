@@ -222,6 +222,11 @@ var PRODUCTS = {
         description:"Сумка Balenciaga Le City Pink. Матеріал — шкіра. Повний комплект.",
         added:"2026-10-12",
         specs:{"Розмір":"23х15","Матеріал":"шкіра","Комплект":"Повний комплект"} },
+    "Бл-5": { dept:"eyewear", category:"Окуляри", brand:"Balenciaga", name:"Окуляри", price:"3500 грн", code:"423",
+        images:["content/watermarked/Бл 5-1.jpg","content/watermarked/Бл 5-2.jpg","content/watermarked/Бл 5-3.jpg","content/watermarked/Бл 5-4.jpg","content/watermarked/Бл 5-5.jpg","content/watermarked/Бл 5-6.jpg"], video:null,
+        description:"Окуляри Balenciaga. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-11-29",
+        specs:{"Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
     "Кч-1": { dept:"bags", category:"Сумки", brand:"Coach", name:"Pillow Tabby Quilted in Borodo", price:"4900 грн", code:"5705",
         images:["content/watermarked/Кч 1-1.jpg","content/watermarked/Кч 1-2.jpg","content/watermarked/Кч 1-3.jpg"], video:"content/watermarked/Кч 1-4.mp4",
