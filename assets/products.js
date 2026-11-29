@@ -578,6 +578,11 @@ var PRODUCTS = {
         description:"Сумка Hermès Birkin 35 cm. Матеріал — шкіра. Розмір — 35/30. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-11-26",
         specs:{"Розмір":"35/30","Матеріал":"Шкіра","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+    "Н-17": { dept:"shoes", category:"Взуття", brand:"Hermès", name:"Chypre Sandals Violet Suede", price:"4100 грн", code:"C-17012",
+        images:["content/watermarked/Н 17-1.jpg","content/watermarked/Н 17-2.jpg","content/watermarked/Н 17-3.jpg","content/watermarked/Н 17-4.jpg","content/watermarked/Н 17-5.jpg","content/watermarked/Н 17-6.jpg","content/watermarked/Н 17-7.jpg","content/watermarked/Н 17-8.jpg","content/watermarked/Н 17-9.jpg"], video:null,
+        description:"Виконані у замші. Мають широкі ремінці з фірмовим вирізом Н. Фіксуються на нозі за допомогою зручної липучки. Внутрішня частина включно з устілкою виконані у шкірі з м'яким амортизаційним шаром для підвищеного комфорту. Підошва виконана з каучуку. Виробник на бірці - Italy. Фактичний виробник - Китай.",
+        added:"2026-11-29",
+        specs:{"Розмір":"36 - 41","Колір":"Violet","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
     "Лп-1": { dept:"bags", category:"Сумки", brand:"Loro Piana", name:"Extra Pocket 23 in Smooth Leather Chocolate Brown", price:"4700 грн", code:"3213",
         images:["content/watermarked/Лп 1-1.jpg","content/watermarked/Лп 1-2.jpg","content/watermarked/Лп 1-3.jpg"], video:"content/watermarked/Лп 1-4.mp4",
