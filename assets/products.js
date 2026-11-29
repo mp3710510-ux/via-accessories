@@ -737,6 +737,11 @@ var PRODUCTS = {
         description:"Годинник Cartier. Розмір — 23/23 мм. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-11-28",
         specs:{"Розмір":"23/23 мм","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+    "Кр-2": { dept:"eyewear", category:"Окуляри", brand:"Cartier", name:"Іміджеві Окуляри Cartier", price:"3500 грн", code:"435",
+        images:["content/watermarked/Кр 2-1.jpg","content/watermarked/Кр 2-2.jpg","content/watermarked/Кр 2-3.jpg","content/watermarked/Кр 2-4.jpg","content/watermarked/Кр 2-5.jpg"], video:"content/watermarked/Кр 2-6.mp4", videos:["content/watermarked/Кр 2-6.mp4"],
+        description:"Окуляри Cartier Іміджеві Cartier. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-11-29",
+        specs:{"Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
     "Нк-2": { dept:"shoes", category:"Взуття", brand:"Nike", name:"P-6000 White/Pink", price:"3300 грн", code:"C-01189",
         images:["content/watermarked/Нк 2-1.jpg","content/watermarked/Нк 2-2.jpg","content/watermarked/Нк 2-3.jpg","content/watermarked/Нк 2-4.jpg","content/watermarked/Нк 2-5.jpg","content/watermarked/Нк 2-6.jpg","content/watermarked/Нк 2-7.jpg","content/watermarked/Нк 2-8.jpg","content/watermarked/Нк 2-9.jpg"], video:null,

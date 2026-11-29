@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cartier — годинники та аксесуари | via.accessories</title>
-<meta name="description" content="Cartier — годинники та аксесуари. Доставка по Україні та Європі.">
+<title>Cartier — годинники, окуляри та аксесуари | via.accessories</title>
+<meta name="description" content="Cartier — годинники, окуляри та аксесуари. Доставка по Україні та Європі.">
 <link rel="canonical" href="https://via-accessories.com.ua/brands/cartier.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="via.accessories">
 <meta property="og:locale" content="uk_UA">
-<meta property="og:title" content="Cartier — годинники та аксесуари | via.accessories">
-<meta property="og:description" content="Cartier — годинники та аксесуари. Доставка по Україні та Європі.">
+<meta property="og:title" content="Cartier — годинники, окуляри та аксесуари | via.accessories">
+<meta property="og:description" content="Cartier — годинники, окуляри та аксесуари. Доставка по Україні та Європі.">
 <meta property="og:url" content="https://via-accessories.com.ua/brands/cartier.html">
 <meta property="og:image" content="https://via-accessories.com.ua/content/watermarked/%D0%9A%D1%80%201-1.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -147,12 +147,17 @@
 <span class="current">Cartier</span>
 </div>
 <h1>Cartier</h1>
-<div class="subtitle">Годинники та аксесуари</div>
+<div class="subtitle">Годинники, окуляри та аксесуари</div>
 <div class="delivery-line">Доставка по Україні та Європі</div>
 </div>
 
 <div class="grid-wrapper">
 <div class="filter-root" data-filter-root data-facets="price,color">
+<nav class="dept-filter" aria-label="Відділи">
+<a href="#" class="active" data-filter="">Усі</a>
+<a href="#hodynnyky" data-filter="hodynnyky">Годинники</a>
+<a href="#okuliary" data-filter="okuliary">Окуляри</a>
+</nav>
 <section class="dept-section" id="hodynnyky">
 <h2>Годинники</h2>
 <div class="grid">
@@ -160,6 +165,35 @@
 </div>
 <div class="dept-more"><a href="../category/hodynnyky/cartier.html">Дивитись усі годинники Cartier</a></div>
 </section>
+<section class="dept-section" id="okuliary">
+<h2>Окуляри</h2>
+<div class="grid">
+<div class="card" data-price="3500" data-brand="cartier" data-brand-name="Cartier" data-color="" data-color-name="" data-added="2026-11-29" data-name="Іміджеві Окуляри Cartier"><a href="../products/cartier-435.html" style="display:block;text-decoration:none;color:inherit;"><div class="card-image"><picture><source type="image/webp" srcset="../content/optimized/%D0%9A%D1%80%202-1-240.webp 240w, ../content/optimized/%D0%9A%D1%80%202-1-480.webp 480w, ../content/optimized/%D0%9A%D1%80%202-1-800.webp 800w, ../content/optimized/%D0%9A%D1%80%202-1-1200.webp 1200w" sizes="(max-width:500px) 100vw, (max-width:900px) 50vw, 25vw"><img src="../content/watermarked/%D0%9A%D1%80%202-1.jpg" width="1200" height="1600" alt="Іміджеві Окуляри Cartier" loading="lazy" decoding="async"></picture></div></a><div class="card-caption"><a href="../products/cartier-435.html" style="text-decoration:none;color:inherit;"><div class="name">Іміджеві Окуляри Cartier</div><div class="price">3500 грн</div><div class="code">435</div></a><button class="add-to-cart" type="button" data-id="Кр-2">У кошик</button></div></div>
+</div>
+<div class="dept-more"><a href="../category/okuliary/cartier.html">Дивитись усі окуляри Cartier</a></div>
+</section>
+<script>
+/* Перемикачі відділів на сторінці бренду. Без JS видно всі секції, а перемикачі — звичайні якорі. */
+(function () {
+    var bar = document.querySelector('.dept-filter');
+    if (!bar) return;
+    var links = bar.querySelectorAll('a'), secs = document.querySelectorAll('.dept-section');
+    function apply(f) {
+        for (var i = 0; i < links.length; i++) links[i].classList.toggle('active', links[i].getAttribute('data-filter') === f);
+        for (var j = 0; j < secs.length; j++) secs[j].hidden = !!f && secs[j].id !== f;
+    }
+    bar.addEventListener('click', function (e) {
+        var a = e.target.closest('a');
+        if (!a) return;
+        e.preventDefault();
+        var f = a.getAttribute('data-filter');
+        apply(f);
+        history.replaceState(null, '', f ? '#' + f : location.pathname + location.search);
+    });
+    var h = location.hash.slice(1);
+    if (h && document.getElementById(h) && bar.querySelector('[data-filter="' + h + '"]')) apply(h);
+})();
+</script>
 </div>
 </div>
 
@@ -214,7 +248,7 @@
 </div>
 </footer>
 <script>
-var LIST_ITEMS = {"Кр-1": {"id": "Кр-1", "name": "Годинник", "price": "5500 грн", "code": "9199", "priceNum": 5500, "img": "content/watermarked/Кр 1-1.jpg"}};
+var LIST_ITEMS = {"Кр-2": {"id": "Кр-2", "name": "Іміджеві Окуляри Cartier", "price": "3500 грн", "code": "435", "priceNum": 3500, "img": "content/watermarked/Кр 2-1.jpg"}, "Кр-1": {"id": "Кр-1", "name": "Годинник", "price": "5500 грн", "code": "9199", "priceNum": 5500, "img": "content/watermarked/Кр 1-1.jpg"}};
 
 /* Кнопка «У кошик» — як у каталозі. Шляхи до фото в LIST_ITEMS — від кореня сайту (cart.html лежить у корені). */
 var addBtns = document.querySelectorAll('.add-to-cart');
