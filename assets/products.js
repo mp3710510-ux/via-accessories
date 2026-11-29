@@ -733,6 +733,12 @@ var PRODUCTS = {
         added:"2026-11-28",
         specs:{"Розмір":"23/23 мм","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
+    "Нк-2": { dept:"shoes", category:"Взуття", brand:"Nike", name:"P-6000 White/Pink", price:"3300 грн", code:"C-01189",
+        images:["content/watermarked/Нк 2-1.jpg","content/watermarked/Нк 2-2.jpg","content/watermarked/Нк 2-3.jpg","content/watermarked/Нк 2-4.jpg","content/watermarked/Нк 2-5.jpg","content/watermarked/Нк 2-6.jpg","content/watermarked/Нк 2-7.jpg","content/watermarked/Нк 2-8.jpg","content/watermarked/Нк 2-9.jpg"], video:null,
+        description:"Виконані з вентилюємої сітки та гладкої шкіри. Повністю прострочені. Всередині м’яка текстильна підкладка та пружна устілка. Підошва з піноматеріалу, протектор – зносостійка гума. Виробник на бірці - Vietnam. Фактичний виробник - Китай. Фірмова коробка та папір Nike.",
+        added:"2026-11-29",
+        specs:{"Розмір":"36 - 40","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+
 };
 
 /* ===== Допоміжні функції ===== */
