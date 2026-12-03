@@ -919,6 +919,12 @@ var PRODUCTS = {
         added:"2026-11-29",
         specs:{"Розмір":"36 - 40","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
+    "Сн-1": { dept:"accessories", category:"Аксесуари", brand:"Celine", name:"Ремінь", price:"2800 грн", code:"977",
+        images:["content/watermarked/Сн 1-1.jpg","content/watermarked/Сн 1-2.jpg","content/watermarked/Сн 1-3.jpg","content/watermarked/Сн 1-4.jpg","content/watermarked/Сн 1-5.jpg"], video:"content/watermarked/Сн 1-6.mp4", videos:["content/watermarked/Сн 1-6.mp4"],
+        description:"Пакування: повне пакування. Ремінь Celine. Матеріал — шкіра. Розмір — 2 см/95 см. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-03",
+        specs:{"Розмір":"2 см/95 см","Матеріал":"Шкіра","Фурнітура":"Уточнювати у менеджера"} },
+
 };
 
 /* ===== Допоміжні функції ===== */
