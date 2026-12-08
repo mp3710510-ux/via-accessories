@@ -880,6 +880,11 @@ var PRODUCTS = {
         description:"Сумка Saint Laurent Vanity Case. Матеріал — шкіра. Розмір — 18х12х7. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-11-26",
         specs:{"Розмір":"18х12х7","Матеріал":"Шкіра","Колір":"Black","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+    "Сл-4": { dept:"bags", category:"Сумки", brand:"Saint Laurent", name:"Niki Vintage Leather in Cream / Gold", price:"5700 грн", code:"3298",
+        images:["content/watermarked/Сл 4-1.jpg"], video:null,
+        description:"Новинка. Сумка Saint Laurent Niki Vintage. Матеріал — шкіра. Розмір — 28х22. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-08",
+        specs:{"Розмір":"28х22","Матеріал":"Шкіра","Колір":"Cream / Gold","Фурнітура":"Уточнювати у менеджера"} },
 
     "Рл-1": { dept:"watches", category:"Годинники", brand:"Rolex", name:"Годинник", price:"5800 грн", code:"9164",
         images:["content/watermarked/Рл 1-1.jpg","content/watermarked/Рл 1-2.jpg","content/watermarked/Рл 1-3.jpg","content/watermarked/Рл 1-4.jpg","content/watermarked/Рл 1-5.jpg"], video:"content/watermarked/Рл 1-6.mp4", videos:["content/watermarked/Рл 1-6.mp4"],
