@@ -885,6 +885,11 @@ var PRODUCTS = {
         description:"Новинка. Сумка Saint Laurent Niki Vintage. Матеріал — шкіра. Розмір — 28х22. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-08",
         specs:{"Розмір":"28х22","Матеріал":"Шкіра","Колір":"Cream / Gold","Фурнітура":"Уточнювати у менеджера"} },
+    "Сл-5": { dept:"bags", category:"Сумки", brand:"Saint Laurent", name:"Niki in Grained Lambskin Milk / Gold", price:"5600 грн", code:"3280",
+        images:["content/watermarked/Сл 5-1.jpg"], video:null,
+        description:"Повний комплект Вкладка crm “⭐️PREMIUM Saint Laurent”. Сумка Saint Laurent Niki Grained. Матеріал — шкіра. Розмір — 28х19. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-08",
+        specs:{"Розмір":"28х19","Матеріал":"Шкіра","Фурнітура":"Уточнювати у менеджера"} },
 
     "Рл-1": { dept:"watches", category:"Годинники", brand:"Rolex", name:"Годинник", price:"5800 грн", code:"9164",
         images:["content/watermarked/Рл 1-1.jpg","content/watermarked/Рл 1-2.jpg","content/watermarked/Рл 1-3.jpg","content/watermarked/Рл 1-4.jpg","content/watermarked/Рл 1-5.jpg"], video:"content/watermarked/Рл 1-6.mp4", videos:["content/watermarked/Рл 1-6.mp4"],
