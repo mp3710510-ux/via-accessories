@@ -106,29 +106,37 @@
 
         .hero-tg {
             position: absolute;
-            top: 16px;
-            left: 16px;
+            top: 24px;
+            left: 24px;
             z-index: 10;
             display: inline-flex;
             align-items: center;
-            gap: 8px;
-            padding: 9px 14px;
-            background: rgba(28,26,23,0.62);
-            border: 1px solid rgba(245,241,234,0.45);
+            gap: 10px;
+            height: 44px;
+            padding: 0 18px;
+            background: rgba(28,26,23,0.92);
+            border: 1px solid var(--color-gold);
             border-radius: 2px;
+            box-shadow: 0 3px 12px rgba(28,26,23,0.25);
             color: #f5f1ea;
             text-decoration: none;
-            font-size: 11px;
+            font-size: 15px;
             line-height: 1;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.3px;
             white-space: nowrap;
-            transition: background 0.3s, border-color 0.3s;
+            transition: background 0.3s, color 0.3s;
         }
 
-        .hero-tg::after { content: ''; position: absolute; inset: -8px; }   /* більша зона натискання */
-        .hero-tg:hover { background: rgba(28,26,23,0.88); border-color: var(--color-gold); }
+        .hero-tg:hover { background: var(--color-gold); color: #1c1a17; }
         .hero-tg:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
-        .hero-tg svg { width: 14px; height: 14px; fill: currentColor; flex-shrink: 0; }
+        .hero-tg svg { width: 22px; height: 22px; fill: var(--color-gold); flex-shrink: 0; transition: fill 0.3s; }
+        .hero-tg:hover svg { fill: currentColor; }
+
+        /* планшет: менше місця між краєм, годинником і назвою */
+        @media (max-width: 1023.98px) {
+            .hero-tg { top: 12px; left: 12px; gap: 7px; padding: 0 11px; font-size: 14px; letter-spacing: 0; }
+            .hero-tg svg { width: 20px; height: 20px; }
+        }
 
         .hero-dots {
             position: absolute;
@@ -169,11 +177,9 @@
         }
 
         .departments-nav {
-            background: rgba(255,255,255,0.55);
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
+            background: #1c1a17;   /* як шапка сайту */
             padding: 30px 40px;
-            border-bottom: 1px solid rgba(0,0,0,0.06);
+            border-bottom: 1px solid rgba(255,255,255,0.06);
         }
 
         .departments-list {
@@ -189,7 +195,7 @@
             font-size: 12px;
             letter-spacing: 3px;
             text-transform: uppercase;
-            color: #1c1a17;
+            color: #f5f1ea;
             text-decoration: none;
             padding-bottom: 4px;
             border-bottom: 1px solid transparent;
@@ -433,12 +439,26 @@
             }
             .hero-slide .brand-list span { display: block; width: auto; }
             .hero-slide .brand-list::before { display: none; }
-            .hero-tg { top: 8px; left: 8px; gap: 5px; padding: 6px 8px; font-size: 10px; letter-spacing: 0.3px; }
-            .hero-tg svg { width: 12px; height: 12px; }
-            .hero-tg .wide { display: none; }
+            /* лівий нижній кут фото: угорі кнопка закрила б годинник і впиралась у назву */
+            .hero-tg { top: calc(56.25cqw - 48px); left: 8px; height: 40px; padding: 0 9px; }
             .hero-dots { bottom: 12px; gap: 14px; }
             .hero-dots span { width: 9px; height: 9px; }
             .hero-dots span:not(.active) { background: rgba(255,255,255,0.9); box-shadow: 0 0 0 1px rgba(28,26,23,0.35); }
+        }
+
+        /* текст кнопки у два рядки, щоб вона не заходила на сумку */
+        @media (max-width: 599.98px) {
+            .hero-tg { gap: 6px; padding: 0 8px; line-height: 1.1; }
+            .hero-tg .wide { display: block; }
+        }
+
+        @media (max-width: 374.98px) {
+            .hero-tg { left: 6px; font-size: 13px; }
+        }
+
+        @media (max-width: 359.98px) {
+            .hero-tg { left: 6px; gap: 5px; padding: 0 6px; font-size: 12px; }
+            .hero-tg svg { width: 17px; height: 17px; }
         }
 
         @media (max-width: 500px) {
@@ -522,7 +542,7 @@
                 </div>
                 <a class="hero-tg" href="https://t.me/via_manager" target="_blank" rel="noopener" aria-label="Написати в Telegram">
                     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
-                    <span><span class="wide">Написати в </span>Telegram</span>
+                    <span><span class="wide">Написати </span>в Telegram</span>
                 </a>
             </div>
 
