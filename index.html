@@ -23,179 +23,135 @@
     <style>
         /* ===== Стили только для главной страницы ===== */
         .hero {
-            width: 100%;
-            height: 600px;
-            overflow: hidden;
+            --hero-max-h: max(600px, calc(100vh - 130px));   /* ПК: фото повністю видно на екрані */
             position: relative;
-            background: #eae5de;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        /* Рамка рівно за пропорціями фото (16:9): нічого не обрізається, зайве місце — кремові поля по боках */
+        .hero-frame {
+            container-type: inline-size;
+            position: relative;
+            width: 100%;
+            max-width: calc(var(--hero-max-h) * 16 / 9);
+            margin: 0 auto;
+            overflow: hidden;
         }
 
         .hero-track {
             display: flex;
             width: 200%;
-            height: 100%;
             transition: transform 1.2s cubic-bezier(0.65, 0, 0.35, 1);
         }
 
         .hero-slide {
             width: 50%;
-            height: 100%;
             position: relative;
             flex-shrink: 0;
         }
 
-        .hero-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .hero-slide img { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; }
 
-        .hero-shelf {
+        /* Розміри тексту — у частках ширини фото (cqw), тому він завжди лишається між руками */
+        .hero-slide .brand-title {
+            position: absolute;
+            top: 2.4cqw;
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 400;
+            font-size: 2.25cqw;
+            line-height: 1;
+            letter-spacing: 0.375em;
+            margin-right: -0.375em;
+            text-indent: 0.375em;
+            white-space: nowrap;
+            text-transform: uppercase;
+            color: #2b2b2b;
+            pointer-events: none;
+        }
+
+        .hero-slide .brand-list {
             position: absolute;
             left: 0;
             right: 0;
             bottom: 0;
-            height: 34%;
-            overflow: hidden;
-            -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 30%);
-            mask-image: linear-gradient(to bottom, transparent 0%, black 30%);
-        }
-
-        .hero-shelf img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center 35%;
-            display: block;
-        }
-
-        .slide-overlay {
-            position: absolute;
-            inset: 0;
+            height: 2.9cqw;              /* смужка під сумкою */
             display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            padding: 50px 60px;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 500;
+            font-size: min(1.6cqw, 17px);
+            line-height: 1;
+            letter-spacing: 0.16em;
+            white-space: nowrap;
+            text-transform: uppercase;
+            color: #2b2b2b;
+            background: linear-gradient(to right, rgba(245,241,234,0) 0%, rgba(245,241,234,0.72) 18%, rgba(245,241,234,0.72) 82%, rgba(245,241,234,0) 100%);
             pointer-events: none;
         }
 
-        .slide-overlay .brand-title {
-            font-weight: inherit;
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 32px;
-            letter-spacing: 12px;
-            text-transform: uppercase;
-            text-align: center;
-            color: #2b2b2b;
-            margin-top: 20px;
-        }
-
-        .slide-overlay .brand-list {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 15px;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            text-align: center;
-            color: #2b2b2b;
-            margin: auto 0;
-            opacity: 0.85;
-        }
-
-        .slide-cta {
+        .hero-tg {
             position: absolute;
-            inset: 0;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: flex-start;
-            padding: 60px 80px;
-            max-width: 60%;
-            background: linear-gradient(to right, rgba(20,15,10,0.65) 0%, rgba(20,15,10,0) 75%);
-        }
-
-        .slide-cta .kicker {
-            font-size: 12px;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            color: var(--color-gold);
-            margin-bottom: 18px;
-        }
-
-        .slide-cta h2 {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 38px;
-            letter-spacing: 2px;
-            line-height: 1.3;
-            color: #f5f1ea;
-            margin-bottom: 16px;
-        }
-
-        .slide-cta .tagline {
-            font-size: 14px;
-            font-weight: 300;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            color: #e8e2d8;
-            margin-bottom: 10px;
-        }
-
-        .slide-cta p {
-            font-size: 15px;
-            font-weight: 300;
-            letter-spacing: 1px;
-            line-height: 1.7;
-            color: #e8e2d8;
-            margin-bottom: 32px;
-        }
-
-        .tg-button {
+            top: 16px;
+            left: 16px;
+            z-index: 10;
             display: inline-flex;
             align-items: center;
-            gap: 12px;
-            padding: 14px 28px;
-            background: #f5f1ea;
-            color: #1c1a17;
-            text-decoration: none;
-            font-size: 13px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
+            gap: 8px;
+            padding: 9px 14px;
+            background: rgba(28,26,23,0.62);
+            border: 1px solid rgba(245,241,234,0.45);
             border-radius: 2px;
-            transition: all 0.3s;
-            pointer-events: auto;
+            color: #f5f1ea;
+            text-decoration: none;
+            font-size: 11px;
+            line-height: 1;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+            transition: background 0.3s, border-color 0.3s;
         }
 
-        .tg-button:hover { background: #2AABEE; color: #fff; transform: translateY(-2px); }
-        .tg-button svg { width: 20px; height: 20px; fill: currentColor; }
+        .hero-tg::after { content: ''; position: absolute; inset: -8px; }   /* більша зона натискання */
+        .hero-tg:hover { background: rgba(28,26,23,0.88); border-color: var(--color-gold); }
+        .hero-tg:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
+        .hero-tg svg { width: 14px; height: 14px; fill: currentColor; flex-shrink: 0; }
 
+        /* Крапки — під фото, щоб не лягали на сумку й рядок брендів */
         .hero-dots {
-            position: absolute;
-            bottom: 30px;
-            left: 50%;
-            transform: translateX(-50%);
             display: flex;
+            justify-content: center;
             gap: 18px;
-            z-index: 10;
+            padding: 14px 0;
             user-select: none;
         }
 
         .hero-dots span {
+            position: relative;
             width: 10px;
             height: 10px;
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.55);
+            background: rgba(28, 26, 23, 0.22);
             cursor: pointer;
             transition: background 0.3s, transform 0.3s;
             display: block;
-            box-shadow: 0 1px 4px rgba(0,0,0,0.25);
             user-select: none;
             -webkit-tap-highlight-color: transparent;
         }
 
+        .hero-dots span::after { content: ''; position: absolute; inset: -9px; }
+
         .hero-dots span:hover {
-            background: rgba(255, 255, 255, 0.9);
+            background: rgba(28, 26, 23, 0.4);
             transform: scale(1.2);
         }
 
         .hero-dots span.active {
             background: var(--color-gold);
             transform: scale(1.35);
-            box-shadow: 0 0 0 4px rgba(201, 168, 106, 0.25), 0 1px 4px rgba(0,0,0,0.25);
+            box-shadow: 0 0 0 4px rgba(201, 168, 106, 0.25);
         }
 
         .departments-nav {
@@ -435,17 +391,6 @@
         }
 
         @media (max-width: 900px) {
-            .hero { height: 420px; }
-            .slide-overlay { padding: 30px 20px; }
-            .slide-overlay .brand-title { font-size: 22px; letter-spacing: 8px; }
-            .slide-overlay .brand-list { font-size: 11px; letter-spacing: 2px; }
-            .slide-cta { padding: 30px 25px; max-width: 100%; }
-            .slide-cta h2 { font-size: 24px; }
-            .slide-cta .tagline { font-size: 11px; letter-spacing: 2px; }
-            .slide-cta p { font-size: 13px; }
-            .hero-dots { bottom: 18px; gap: 14px; }
-            .hero-dots span { width: 9px; height: 9px; }
-            .hero-shelf { height: 26%; }
             .departments-nav { padding: 20px; }
             .departments-list { gap: 20px; }
             .hits { padding: 60px 20px 10px; }
@@ -457,8 +402,35 @@
             .about .highlight { font-size: 16px; letter-spacing: 2px; }
         }
 
+        @media (max-width: 767.98px) {
+            .hero-slide .brand-title { top: 1.9cqw; left: 51.3%; font-size: 2.85cqw; font-weight: 500; letter-spacing: 0.16em; margin-right: -0.16em; text-indent: 0.16em; }
+            .hero-slide .brand-list {
+                position: static;
+                display: block;
+                height: auto;
+                padding: 12px 16px 0;
+                font-size: 12px;
+                line-height: 1.5;
+                letter-spacing: 1.5px;
+                white-space: normal;
+                text-wrap: balance;
+                text-align: center;
+                background: none;
+            }
+            .hero-tg { top: 8px; left: 8px; gap: 5px; padding: 6px 8px; font-size: 10px; letter-spacing: 0.3px; }
+            .hero-tg svg { width: 12px; height: 12px; }
+            .hero-tg .wide { display: none; }
+            .hero-dots { gap: 14px; padding: 12px 0; transition: transform 1.2s cubic-bezier(0.65, 0, 0.35, 1); }
+            /* слайд 1 без тексту: крапки по центру кремової смуги під фото */
+            .hero-dots:has(span:first-child.active) { transform: translateY(-24px); }
+            .hero-dots span { width: 9px; height: 9px; }
+        }
+
+        @media (min-width: 590px) and (max-width: 767.98px) {
+            .hero-dots:has(span:first-child.active) { transform: translateY(-15px); }
+        }
+
         @media (max-width: 500px) {
-            .hero { height: 340px; }
             .hits-grid { grid-template-columns: 1fr; }
         }
     </style>
@@ -517,34 +489,35 @@
     </header>
 
     <div class="hero">
-        <div class="hero-track" id="heroTrack">
+        <div class="hero-frame">
+            <div class="hero-track" id="heroTrack">
 
-            <div class="hero-slide">
-                <picture><source type="image/webp" srcset="content/optimized/slide1-240.webp 240w, content/optimized/slide1-480.webp 480w, content/optimized/slide1-800.webp 800w, content/optimized/slide1-1200.webp 1200w, content/optimized/slide1-1344.webp 1344w" sizes="100vw"><img src="slide1.jpg" width="1344" height="768" alt="Слайд 1" fetchpriority="high" decoding="async"></picture>
-                <div class="slide-overlay">
+                <div class="hero-slide">
+                    <picture>
+                        <source media="(max-width: 767.98px)" type="image/webp" srcset="assets/hero/hero1-900.webp" width="900" height="506">
+                        <source type="image/webp" srcset="assets/hero/hero1-900.webp 900w, assets/hero/hero1-1344.webp 1344w, assets/hero/hero1-1920.webp 1920w" sizes="min(100vw, max(1067px, calc((100vh - 130px) * 1.778)))">
+                        <img src="assets/hero/hero1-1344.jpg" width="1344" height="756" alt="Брендові сумки на срібній таці під клошем" fetchpriority="high" decoding="async">
+                    </picture>
+                </div>
+
+                <div class="hero-slide">
+                    <picture>
+                        <source media="(max-width: 767.98px)" type="image/webp" srcset="assets/hero/hero2-900.webp" width="900" height="506">
+                        <source type="image/webp" srcset="assets/hero/hero2-900.webp 900w, assets/hero/hero2-1344.webp 1344w, assets/hero/hero2-1920.webp 1920w" sizes="min(100vw, max(1067px, calc((100vh - 130px) * 1.778)))">
+                        <img src="assets/hero/hero2-1344.jpg" width="1344" height="756" alt="Синя сумка Dior у руках із золотими браслетами та каблучками" loading="lazy" decoding="async">
+                    </picture>
                     <h1 class="brand-title">via.accessories</h1>
                     <div class="brand-list">
                         Chanel · Louis Vuitton · Hermès · Rolex · Dior · Gucci · Prada · Cartier
                     </div>
                 </div>
-                <div class="hero-shelf">
-                    <picture><source type="image/webp" srcset="content/optimized/slide2-240.webp 240w, content/optimized/slide2-480.webp 480w, content/optimized/slide2-800.webp 800w, content/optimized/slide2-1200.webp 1200w, content/optimized/slide2-1344.webp 1344w" sizes="100vw"><img src="slide2.jpg" width="1344" height="768" alt="Полиця" decoding="async"></picture>
-                </div>
+
             </div>
 
-            <div class="hero-slide">
-                <picture><source type="image/webp" srcset="content/optimized/slide3-240.webp 240w, content/optimized/slide3-480.webp 480w, content/optimized/slide3-800.webp 800w, content/optimized/slide3-1200.webp 1200w, content/optimized/slide3-1344.webp 1344w" sizes="100vw"><img src="slide3.jpg" width="1344" height="768" alt="Слайд 2" loading="lazy" decoding="async"></picture>
-                <div class="slide-cta">
-                    <p>Для замовлення звʼяжіться з нами в Telegram.<br>Відповімо протягом кількох хвилин.</p>
-                    <a class="tg-button" href="https://t.me/via_manager" target="_blank" rel="noopener">
-                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
-                        </svg>
-                        Написати в Telegram
-                    </a>
-                </div>
-            </div>
-
+            <a class="hero-tg" href="https://t.me/via_manager" target="_blank" rel="noopener" aria-label="Написати в Telegram">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                <span><span class="wide">Написати в </span>Telegram</span>
+            </a>
         </div>
 
         <div class="hero-dots" id="heroDots">
