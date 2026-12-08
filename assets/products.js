@@ -950,6 +950,12 @@ var PRODUCTS = {
         added:"2026-12-08",
         specs:{"Розмір":"18,5x13x6","Матеріал":"Шкіра","Фурнітура":"Уточнювати у менеджера"} },
 
+    "Пн-1": { dept:"bags", category:"Сумки", brand:"Pinko", name:"Сумка", price:"5200 грн", code:"92025",
+        images:["content/watermarked/Пн 1-1.jpg","content/watermarked/Пн 1-2.jpg","content/watermarked/Пн 1-3.jpg","content/watermarked/Пн 1-4.jpg","content/watermarked/Пн 1-5.jpg","content/watermarked/Пн 1-6.jpg","content/watermarked/Пн 1-7.jpg","content/watermarked/Пн 1-8.jpg","content/watermarked/Пн 1-9.jpg","content/watermarked/Пн 1-10.jpg"], video:null,
+        description:"Два відділи. Сумка Pinko. Матеріал — шкіра. Розмір — 27х18х7. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-08",
+        specs:{"Розмір":"27х18х7","Матеріал":"Шкіра","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+
 };
 
 /* ===== Допоміжні функції ===== */
