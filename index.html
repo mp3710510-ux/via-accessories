@@ -36,29 +36,40 @@
             transition: transform 1.2s cubic-bezier(0.65, 0, 0.35, 1);
         }
 
-        /* Висота 600px; на вужчих екранах — за пропорцією фото, на дуже широких росте разом із шириною.
-           Тому фото обрізається лише зверху/знизу, ніколи з боків. */
+        /* ПК: банер займає екран під шапкою, але не вищий за фото (16:9) і не нижчий за 600px
+           (вужче ~1067px — за пропорцією фото, щоб не різати боки).
+           --u — один піксель фото 1344×756; --y1/--y2 — скільки фото сховано зверху на слайдах 1 і 2. */
+        .hero-slide {
+            --topbar: 80px;
+            --u: calc(100cqw / 1344);
+            --h: max(min(600px, 56.25cqw), min(100vh - var(--topbar), 56.25cqw));
+            /* рука над клошем починається на 25, сумки закінчуються на 603 */
+            --y1: max(min(20 * var(--u), 56.25cqw - var(--h)), 605 * var(--u) - var(--h));
+            /* сумка закінчується на 715; більше 110 ховати не можна — назві забракне місця між руками */
+            --y2: clamp(0px, 718 * var(--u) - var(--h), 110 * var(--u));
+        }
+
         .hero-slide {
             width: 50%;
-            height: max(min(600px, 56.25cqw), 31.25cqw);
+            height: var(--h);
             position: relative;
             flex-shrink: 0;
             overflow: hidden;
         }
 
         .hero-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .hero-slide-1 img { object-position: 50% 57%; }
-        .hero-slide-2 img { object-position: 50% 36%; }
+        .hero-slide-1 img { object-position: 50% calc(-1 * var(--y1)); }
+        .hero-slide-2 img { object-position: 50% calc(-1 * var(--y2)); }
 
-        /* Проміжок між руками в пікселях майже однаковий на всіх ширинах ПК, тому й розмір сталий */
+        /* Що нижче по фото, то вужчий проміжок між руками — розмір назви зменшується разом із ним */
         .hero-slide .brand-title {
             position: absolute;
-            top: 16px;
+            top: max(0.95cqw, 2.3cqw - var(--y2));
             left: 50.9%;
             transform: translateX(-50%);
             font-family: 'Cormorant Garamond', serif;
             font-weight: 500;
-            font-size: max(min(20px, 2cqw), 1.04cqw);
+            font-size: min(2cqw, 29.5 * var(--u) - 0.134 * var(--y2));
             line-height: 1;
             letter-spacing: 0.375em;
             margin-right: -0.375em;
@@ -79,7 +90,7 @@
             justify-content: space-between;
             font-family: 'Cormorant Garamond', serif;
             font-weight: 500;
-            font-size: min(1.28cqw, 18px);
+            font-size: min(1.28cqw, max(18px, 0.95cqw));
             line-height: 1;
             letter-spacing: 0.12em;
             white-space: nowrap;
@@ -409,7 +420,7 @@
             /* Висоту задає слайд 2 (повне фото + бренди), слайд 1 її заповнює */
             .hero-slide { height: auto; }
             .hero-slide-1 img { position: absolute; inset: 0; object-position: 58% 50%; }
-            .hero-slide-2 img { height: auto; aspect-ratio: 16 / 9; }
+            .hero-slide-2 img { height: auto; aspect-ratio: 16 / 9; object-position: 50% 50%; }
             .hero-slide .brand-title { top: 1.9cqw; left: 51.3%; font-size: 2.85cqw; letter-spacing: 0.16em; margin-right: -0.16em; }
             .hero-slide .brand-list {
                 position: static;
