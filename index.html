@@ -93,6 +93,8 @@
             pointer-events: none;
         }
 
+        .hero-brands { display: none; }   /* лише телефон, див. нижче */
+
         .hero-tg {
             position: absolute;
             top: 16px;
@@ -404,30 +406,27 @@
 
         @media (max-width: 767.98px) {
             .hero-slide .brand-title { top: 1.9cqw; left: 51.3%; font-size: 2.85cqw; font-weight: 500; letter-spacing: 0.16em; margin-right: -0.16em; text-indent: 0.16em; }
-            .hero-slide .brand-list {
-                position: static;
+            /* один нерухомий рядок під фото — спільний для обох слайдів */
+            .hero-slide .brand-list { display: none; }
+            .hero-brands {
                 display: block;
-                height: auto;
                 padding: 12px 16px 0;
+                font-family: 'Cormorant Garamond', serif;
+                font-weight: 500;
+                text-transform: uppercase;
+                color: #2b2b2b;
                 font-size: 12px;
                 line-height: 1.5;
                 letter-spacing: 1.5px;
                 white-space: normal;
                 text-wrap: balance;
                 text-align: center;
-                background: none;
             }
             .hero-tg { top: 8px; left: 8px; gap: 5px; padding: 6px 8px; font-size: 10px; letter-spacing: 0.3px; }
             .hero-tg svg { width: 12px; height: 12px; }
             .hero-tg .wide { display: none; }
-            .hero-dots { gap: 14px; padding: 12px 0; transition: transform 1.2s cubic-bezier(0.65, 0, 0.35, 1); }
-            /* слайд 1 без тексту: крапки по центру кремової смуги під фото */
-            .hero-dots:has(span:first-child.active) { transform: translateY(-24px); }
+            .hero-dots { gap: 14px; padding: 12px 0; }
             .hero-dots span { width: 9px; height: 9px; }
-        }
-
-        @media (min-width: 590px) and (max-width: 767.98px) {
-            .hero-dots:has(span:first-child.active) { transform: translateY(-15px); }
         }
 
         @media (max-width: 500px) {
@@ -518,6 +517,10 @@
                 <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
                 <span><span class="wide">Написати в </span>Telegram</span>
             </a>
+        </div>
+
+        <div class="hero-brands">
+            Chanel · Louis Vuitton · Hermès · Rolex · Dior · Gucci · Prada · Cartier
         </div>
 
         <div class="hero-dots" id="heroDots">
