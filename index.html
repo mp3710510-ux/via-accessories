@@ -23,20 +23,11 @@
     <style>
         /* ===== Стили только для главной страницы ===== */
         .hero {
-            --hero-max-h: max(600px, calc(100vh - 130px));   /* ПК: фото повністю видно на екрані */
-            position: relative;
-            width: 100%;
-            overflow: hidden;
-        }
-
-        /* Рамка рівно за пропорціями фото (16:9): нічого не обрізається, зайве місце — кремові поля по боках */
-        .hero-frame {
             container-type: inline-size;
             position: relative;
             width: 100%;
-            max-width: calc(var(--hero-max-h) * 16 / 9);
-            margin: 0 auto;
             overflow: hidden;
+            touch-action: pan-y;
         }
 
         .hero-track {
@@ -45,55 +36,62 @@
             transition: transform 1.2s cubic-bezier(0.65, 0, 0.35, 1);
         }
 
+        /* Висота 600px; на вужчих екранах — за пропорцією фото, на дуже широких росте разом із шириною.
+           Тому фото обрізається лише зверху/знизу, ніколи з боків. */
         .hero-slide {
             width: 50%;
+            height: max(min(600px, 56.25cqw), 31.25cqw);
             position: relative;
             flex-shrink: 0;
+            overflow: hidden;
         }
 
-        .hero-slide img { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; }
+        .hero-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .hero-slide-1 img { object-position: 50% 57%; }
+        .hero-slide-2 img { object-position: 50% 36%; }
 
-        /* Розміри тексту — у частках ширини фото (cqw), тому він завжди лишається між руками */
+        /* Проміжок між руками в пікселях майже однаковий на всіх ширинах ПК, тому й розмір сталий */
         .hero-slide .brand-title {
             position: absolute;
-            top: 2.4cqw;
-            left: 50%;
+            top: 16px;
+            left: 50.9%;
             transform: translateX(-50%);
             font-family: 'Cormorant Garamond', serif;
-            font-weight: 400;
-            font-size: 2.25cqw;
+            font-weight: 500;
+            font-size: max(min(20px, 2cqw), 1.04cqw);
             line-height: 1;
             letter-spacing: 0.375em;
             margin-right: -0.375em;
-            text-indent: 0.375em;
             white-space: nowrap;
             text-transform: uppercase;
             color: #2b2b2b;
             pointer-events: none;
         }
 
+        /* Рядок брендів: по чотири з обох боків сумки (сумка займає 36–64% ширини фото) */
         .hero-slide .brand-list {
             position: absolute;
             left: 0;
             right: 0;
             bottom: 0;
-            height: 2.9cqw;              /* смужка під сумкою */
+            padding: 44px 0 26px;
             display: flex;
-            align-items: center;
-            justify-content: center;
+            justify-content: space-between;
             font-family: 'Cormorant Garamond', serif;
             font-weight: 500;
-            font-size: min(1.6cqw, 17px);
+            font-size: min(1.28cqw, 18px);
             line-height: 1;
-            letter-spacing: 0.16em;
+            letter-spacing: 0.12em;
             white-space: nowrap;
             text-transform: uppercase;
             color: #2b2b2b;
-            background: linear-gradient(to right, rgba(245,241,234,0) 0%, rgba(245,241,234,0.72) 18%, rgba(245,241,234,0.72) 82%, rgba(245,241,234,0) 100%);
             pointer-events: none;
         }
 
-        .hero-brands { display: none; }   /* лише телефон, див. нижче */
+        .hero-slide .brand-list span { width: 36%; text-align: center; position: relative; }
+        /* світлий градієнт лише під текстом, сумка лишається чистою */
+        .hero-slide .brand-list::before { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(245,241,234,0.75), rgba(245,241,234,0.5) 45%, rgba(245,241,234,0)); -webkit-mask-image: linear-gradient(to right, #000 30%, transparent 36%, transparent 64%, #000 70%); mask-image: linear-gradient(to right, #000 30%, transparent 36%, transparent 64%, #000 70%); }
+        .hero-slide .brand-list .sep { display: none; }
 
         .hero-tg {
             position: absolute;
@@ -121,12 +119,14 @@
         .hero-tg:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
         .hero-tg svg { width: 14px; height: 14px; fill: currentColor; flex-shrink: 0; }
 
-        /* Крапки — під фото, щоб не лягали на сумку й рядок брендів */
         .hero-dots {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
             display: flex;
-            justify-content: center;
             gap: 18px;
-            padding: 14px 0;
+            z-index: 10;
             user-select: none;
         }
 
@@ -135,10 +135,11 @@
             width: 10px;
             height: 10px;
             border-radius: 50%;
-            background: rgba(28, 26, 23, 0.22);
+            background: rgba(255, 255, 255, 0.55);
             cursor: pointer;
             transition: background 0.3s, transform 0.3s;
             display: block;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.25);
             user-select: none;
             -webkit-tap-highlight-color: transparent;
         }
@@ -146,14 +147,14 @@
         .hero-dots span::after { content: ''; position: absolute; inset: -9px; }
 
         .hero-dots span:hover {
-            background: rgba(28, 26, 23, 0.4);
+            background: rgba(255, 255, 255, 0.9);
             transform: scale(1.2);
         }
 
         .hero-dots span.active {
             background: var(--color-gold);
             transform: scale(1.35);
-            box-shadow: 0 0 0 4px rgba(201, 168, 106, 0.25);
+            box-shadow: 0 0 0 4px rgba(201, 168, 106, 0.25), 0 1px 4px rgba(0,0,0,0.25);
         }
 
         .departments-nav {
@@ -405,28 +406,28 @@
         }
 
         @media (max-width: 767.98px) {
-            .hero-slide .brand-title { top: 1.9cqw; left: 51.3%; font-size: 2.85cqw; font-weight: 500; letter-spacing: 0.16em; margin-right: -0.16em; text-indent: 0.16em; }
-            /* один нерухомий рядок під фото — спільний для обох слайдів */
-            .hero-slide .brand-list { display: none; }
-            .hero-brands {
+            /* Висоту задає слайд 2 (повне фото + бренди), слайд 1 її заповнює */
+            .hero-slide { height: auto; }
+            .hero-slide-1 img { position: absolute; inset: 0; object-position: 58% 50%; }
+            .hero-slide-2 img { height: auto; aspect-ratio: 16 / 9; }
+            .hero-slide .brand-title { top: 1.9cqw; left: 51.3%; font-size: 2.85cqw; letter-spacing: 0.16em; margin-right: -0.16em; }
+            .hero-slide .brand-list {
+                position: static;
                 display: block;
-                padding: 12px 16px 0;
-                font-family: 'Cormorant Garamond', serif;
-                font-weight: 500;
-                text-transform: uppercase;
-                color: #2b2b2b;
-                font-size: 12px;
+                padding: 9px 12px 30px;
+                font-size: min(12px, 3.2cqw);
                 line-height: 1.5;
-                letter-spacing: 1.5px;
-                white-space: normal;
-                text-wrap: balance;
+                letter-spacing: 0.1em;
                 text-align: center;
             }
+            .hero-slide .brand-list span { display: block; width: auto; }
+            .hero-slide .brand-list::before { display: none; }
             .hero-tg { top: 8px; left: 8px; gap: 5px; padding: 6px 8px; font-size: 10px; letter-spacing: 0.3px; }
             .hero-tg svg { width: 12px; height: 12px; }
             .hero-tg .wide { display: none; }
-            .hero-dots { gap: 14px; padding: 12px 0; }
+            .hero-dots { bottom: 12px; gap: 14px; }
             .hero-dots span { width: 9px; height: 9px; }
+            .hero-dots span:not(.active) { background: rgba(255,255,255,0.9); box-shadow: 0 0 0 1px rgba(28,26,23,0.35); }
         }
 
         @media (max-width: 500px) {
@@ -487,40 +488,33 @@
         </div>
     </header>
 
-    <div class="hero">
-        <div class="hero-frame">
-            <div class="hero-track" id="heroTrack">
+    <div class="hero" id="hero">
+        <div class="hero-track" id="heroTrack">
 
-                <div class="hero-slide">
-                    <picture>
-                        <source media="(max-width: 767.98px)" type="image/webp" srcset="assets/hero/hero1-900.webp" width="900" height="506">
-                        <source type="image/webp" srcset="assets/hero/hero1-900.webp 900w, assets/hero/hero1-1344.webp 1344w, assets/hero/hero1-1920.webp 1920w" sizes="min(100vw, max(1067px, calc((100vh - 130px) * 1.778)))">
-                        <img src="assets/hero/hero1-1344.jpg" width="1344" height="756" alt="Брендові сумки на срібній таці під клошем" fetchpriority="high" decoding="async">
-                    </picture>
-                </div>
-
-                <div class="hero-slide">
-                    <picture>
-                        <source media="(max-width: 767.98px)" type="image/webp" srcset="assets/hero/hero2-900.webp" width="900" height="506">
-                        <source type="image/webp" srcset="assets/hero/hero2-900.webp 900w, assets/hero/hero2-1344.webp 1344w, assets/hero/hero2-1920.webp 1920w" sizes="min(100vw, max(1067px, calc((100vh - 130px) * 1.778)))">
-                        <img src="assets/hero/hero2-1344.jpg" width="1344" height="756" alt="Синя сумка Dior у руках із золотими браслетами та каблучками" loading="lazy" decoding="async">
-                    </picture>
-                    <h1 class="brand-title">via.accessories</h1>
-                    <div class="brand-list">
-                        Chanel · Louis Vuitton · Hermès · Rolex · Dior · Gucci · Prada · Cartier
-                    </div>
-                </div>
-
+            <div class="hero-slide hero-slide-1">
+                <picture>
+                    <source media="(max-width: 767.98px)" type="image/webp" srcset="assets/hero/hero1-900.webp" width="900" height="506">
+                    <source type="image/webp" srcset="assets/hero/hero1-900.webp 900w, assets/hero/hero1-1344.webp 1344w, assets/hero/hero1-1920.webp 1920w" sizes="100vw">
+                    <img src="assets/hero/hero1-1344.jpg" width="1344" height="756" alt="Брендові сумки на срібній таці під клошем" fetchpriority="high" decoding="async">
+                </picture>
             </div>
 
-            <a class="hero-tg" href="https://t.me/via_manager" target="_blank" rel="noopener" aria-label="Написати в Telegram">
-                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
-                <span><span class="wide">Написати в </span>Telegram</span>
-            </a>
-        </div>
+            <div class="hero-slide hero-slide-2">
+                <picture>
+                    <source media="(max-width: 767.98px)" type="image/webp" srcset="assets/hero/hero2-900.webp" width="900" height="506">
+                    <source type="image/webp" srcset="assets/hero/hero2-900.webp 900w, assets/hero/hero2-1344.webp 1344w, assets/hero/hero2-1920.webp 1920w" sizes="100vw">
+                    <img src="assets/hero/hero2-1344.jpg" width="1344" height="756" alt="Синя сумка Dior у руках із золотими браслетами та каблучками" loading="lazy" decoding="async">
+                </picture>
+                <h1 class="brand-title">via.accessories</h1>
+                <div class="brand-list">
+                    <span>Chanel · Louis Vuitton · Hermès · Rolex</span><i class="sep"> · </i><span>Dior · Gucci · Prada · Cartier</span>
+                </div>
+                <a class="hero-tg" href="https://t.me/via_manager" target="_blank" rel="noopener" aria-label="Написати в Telegram">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                    <span><span class="wide">Написати в </span>Telegram</span>
+                </a>
+            </div>
 
-        <div class="hero-brands">
-            Chanel · Louis Vuitton · Hermès · Rolex · Dior · Gucci · Prada · Cartier
         </div>
 
         <div class="hero-dots" id="heroDots">
@@ -655,6 +649,17 @@
         var dots = document.querySelectorAll('#heroDots span');
         var currentSlide = 0;
         var totalSlides = 2;
+        var hero = document.getElementById('hero');
+        var heroTg = document.querySelector('.hero-tg');
+        var SLIDE_MS = 5000 + 1200;   // 5 с слайд стоїть + 1,2 с анімація перегортання
+        var slideTimer = null;
+        var heroHovered = false;
+
+        function restartTimer() {
+            clearTimeout(slideTimer);
+            if (heroHovered) return;
+            slideTimer = setTimeout(function() { goToSlide((currentSlide + 1) % totalSlides); }, SLIDE_MS);
+        }
 
         function goToSlide(index) {
             currentSlide = index;
@@ -663,12 +668,32 @@
                 if (i === index) { dots[i].classList.add('active'); }
                 else { dots[i].classList.remove('active'); }
             }
+            heroTg.tabIndex = index === 1 ? 0 : -1;
+            restartTimer();
         }
 
-        setInterval(function() {
-            var next = (currentSlide + 1) % totalSlides;
-            goToSlide(next);
-        }, 6000);
+        // пауза, поки мишка над банером (дотик пальцем не рахується)
+        hero.addEventListener('pointerenter', function(e) {
+            if (e.pointerType === 'mouse') { heroHovered = true; clearTimeout(slideTimer); }
+        });
+        hero.addEventListener('pointerleave', function(e) {
+            if (e.pointerType === 'mouse') { heroHovered = false; restartTimer(); }
+        });
+
+        // свайп
+        var touchX = 0, touchY = 0;
+        hero.addEventListener('touchstart', function(e) {
+            touchX = e.touches[0].clientX; touchY = e.touches[0].clientY;
+        }, { passive: true });
+        hero.addEventListener('touchend', function(e) {
+            var dx = e.changedTouches[0].clientX - touchX, dy = e.changedTouches[0].clientY - touchY;
+            if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
+            var next = currentSlide + (dx < 0 ? 1 : -1);
+            if (next >= 0 && next < totalSlides) goToSlide(next);
+        }, { passive: true });
+
+        heroTg.tabIndex = -1;   // слайд 1: кнопка поза екраном
+        restartTimer();
 
         for (var i = 0; i < dots.length; i++) {
             (function(i) {
