@@ -880,7 +880,7 @@ var PRODUCTS = {
         added:"2026-11-23",
         specs:{"Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
     "Бг-2": { dept:"watches", category:"Годинники", brand:"Bvlgari", name:"Годинник", price:"5600 грн", code:"9266",
-        images:["content/watermarked/Бг 2-1.jpg","content/watermarked/Бг 2-2.jpg","content/watermarked/Бг 2-3.jpg","content/watermarked/Бг 2-4.jpg","content/watermarked/Бг 2-5.jpg","content/watermarked/Бг 2-6.jpg","content/watermarked/Бг 2-7.jpg"], video:"content/watermarked/Бг 2-8.mp4", videos:["content/watermarked/Бг 2-8.mp4"],
+        images:["content/watermarked/Бг 2-6.jpg","content/watermarked/Бг 2-4.jpg","content/watermarked/Бг 2-3.jpg","content/watermarked/Бг 2-5.jpg","content/watermarked/Бг 2-7.jpg","content/watermarked/Бг 2-1.jpg","content/watermarked/Бг 2-2.jpg"], video:"content/watermarked/Бг 2-8.mp4", videos:["content/watermarked/Бг 2-8.mp4"],
         description:"Годинник Bvlgari. Розмір — 32мм /22мм. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-08",
         specs:{"Розмір":"32мм /22мм","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
