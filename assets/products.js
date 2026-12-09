@@ -628,6 +628,11 @@ var PRODUCTS = {
         description:"Сумка Dolce & Gabbana DG Logo Leopard Patent Mini Bag. Матеріал — шкіра. Повний комплект.",
         added:"2026-10-12",
         specs:{"Розмір":"16х14","Матеріал":"шкіра","Комплект":"Повний комплект"} },
+    "Дг-6": { dept:"bags", category:"Сумки", brand:"Dolce & Gabbana", name:"Sicily", price:"6600 грн", code:"3562",
+        images:["content/watermarked/Дг 6-1.jpg","content/watermarked/Дг 6-2.jpg","content/watermarked/Дг 6-3.jpg","content/watermarked/Дг 6-4.jpg","content/watermarked/Дг 6-5.jpg"], video:"content/watermarked/Дг 6-6.mp4", videos:["content/watermarked/Дг 6-6.mp4"],
+        description:"Сумка Dolce & Gabbana Sicily. Матеріал — шкіра. Розмір — 25/19. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-09",
+        specs:{"Розмір":"25/19","Матеріал":"Шкіра","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
     "Н-1": { dept:"bags", category:"Сумки", brand:"Hermès", name:"Kelly Mini 19 Bag in Black Epsom Leather with Gold", price:"4900 грн", code:"3482",
         images:["content/watermarked/Н 1-1.jpg","content/watermarked/Н 1-2.jpg","content/watermarked/Н 1-3.jpg"], video:"content/watermarked/Н 1-4.mp4",
