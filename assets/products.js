@@ -891,6 +891,11 @@ var PRODUCTS = {
         description:"Годинник Bvlgari. Розмір — 32мм /22мм. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-08",
         specs:{"Розмір":"32мм /22мм","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+    "Бг-3": { dept:"jewelry", category:"Прикраси", brand:"Bvlgari", name:"Браслет", price:"2700 грн", code:"8274",
+        images:["content/watermarked/Бг 3-1.jpg","content/watermarked/Бг 3-2.jpg","content/watermarked/Бг 3-3.jpg","content/watermarked/Бг 3-4.jpg"], video:"content/watermarked/Бг 3-5.mp4", videos:["content/watermarked/Бг 3-5.mp4"],
+        description:"Повне оригінальне пакування Гравіювання бренду. Браслет Bvlgari. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-09",
+        specs:{"Фурнітура":"Уточнювати у менеджера"} },
 
     "Сл-2": { dept:"bags", category:"Сумки", brand:"Saint Laurent", name:"Sunset", price:"5200 грн", code:"5417",
         images:["content/watermarked/Сл 2-1.jpg","content/watermarked/Сл 2-2.jpg","content/watermarked/Сл 2-3.jpg","content/watermarked/Сл 2-4.jpg","content/watermarked/Сл 2-5.jpg"], video:"content/watermarked/Сл 2-6.mp4", videos:["content/watermarked/Сл 2-6.mp4"],
