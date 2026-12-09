@@ -896,6 +896,11 @@ var PRODUCTS = {
         description:"Повне оригінальне пакування Гравіювання бренду. Браслет Bvlgari. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-09",
         specs:{"Фурнітура":"Уточнювати у менеджера"} },
+    "Бг-4": { dept:"jewelry", category:"Прикраси", brand:"Bvlgari", name:"Браслет", price:"2700 грн", code:"8273",
+        images:["content/watermarked/Бг 4-1.jpg","content/watermarked/Бг 4-2.jpg","content/watermarked/Бг 4-3.jpg","content/watermarked/Бг 4-4.jpg"], video:"content/watermarked/Бг 4-5.mp4", videos:["content/watermarked/Бг 4-5.mp4"],
+        description:"Гравіювання бренду. Браслет Bvlgari. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-09",
+        specs:{"Фурнітура":"Уточнювати у менеджера"} },
 
     "Сл-2": { dept:"bags", category:"Сумки", brand:"Saint Laurent", name:"Sunset", price:"5200 грн", code:"5417",
         images:["content/watermarked/Сл 2-1.jpg","content/watermarked/Сл 2-2.jpg","content/watermarked/Сл 2-3.jpg","content/watermarked/Сл 2-4.jpg","content/watermarked/Сл 2-5.jpg"], video:"content/watermarked/Сл 2-6.mp4", videos:["content/watermarked/Сл 2-6.mp4"],
