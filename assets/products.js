@@ -848,6 +848,11 @@ var PRODUCTS = {
         description:"Один відділ. Сумка Miu Miu Arcadie. Матеріал — leather. Розмір — 27x13x9. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-08",
         specs:{"Розмір":"27x13x9","Матеріал":"Leather","Колір":"Beige","Фурнітура":"Уточнювати у менеджера"} },
+    "Мм-7": { dept:"bags", category:"Сумки", brand:"Miu Miu", name:"Arcadie Cream Leather Bag", price:"5900 грн", code:"3559",
+        images:["content/watermarked/Мм 7-1.jpg"], video:null,
+        description:"Сумка Miu Miu Arcadie. Матеріал — шкіра. Розмір — 23х12. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-10",
+        specs:{"Розмір":"23х12","Матеріал":"Шкіра","Колір":"Cream","Фурнітура":"Уточнювати у менеджера"} },
 
     "Гч-1": { dept:"accessories", category:"Аксесуари", brand:"Gucci", name:"Двосторонній палантин/шарф", price:"2800 грн", code:"128",
         images:["content/watermarked/Гч 1-1.jpg","content/watermarked/Гч 1-2.jpg","content/watermarked/Гч 1-3.jpg","content/watermarked/Гч 1-4.jpg"], video:null,
