@@ -987,6 +987,11 @@ var PRODUCTS = {
         description:"Виконані з вентилюємої сітки та гладкої шкіри. Повністю прострочені. Всередині м’яка текстильна підкладка та пружна устілка. Підошва з піноматеріалу, протектор – зносостійка гума. Виробник на бірці - Vietnam. Фактичний виробник - Китай. Фірмова коробка та папір Nike.",
         added:"2026-11-29",
         specs:{"Розмір":"36 - 40","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+    "Нк-3": { dept:"shoes", category:"Взуття", brand:"Nike", name:"Dunk Low Khaki/Leo", price:"3700 грн", code:"C-01369",
+        images:["content/watermarked/Нк 3-1.jpg","content/watermarked/Нк 3-2.jpg","content/watermarked/Нк 3-3.jpg","content/watermarked/Нк 3-4.jpg","content/watermarked/Нк 3-5.jpg","content/watermarked/Нк 3-6.jpg","content/watermarked/Нк 3-7.jpg","content/watermarked/Нк 3-8.jpg","content/watermarked/Нк 3-9.jpg"], video:null,
+        description:"Виконані з різних типів шкіри. Повністю прострочені. Всередині текстильна підкладка та пружна устілка. Підошва виконана з піноматеріалу EVA, протектор – зносостійка гума. Виробник на бірці - Vietnam. Фактичний виробник - Китай. Фірмова коробка та папір Nike.",
+        added:"2026-12-10",
+        specs:{"Розмір":"36 - 41","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
     "Сн-1": { dept:"accessories", category:"Аксесуари", brand:"Celine", name:"Ремінь", price:"2800 грн", code:"977",
         images:["content/watermarked/Сн 1-1.jpg","content/watermarked/Сн 1-2.jpg","content/watermarked/Сн 1-3.jpg","content/watermarked/Сн 1-4.jpg","content/watermarked/Сн 1-5.jpg"], video:"content/watermarked/Сн 1-6.mp4", videos:["content/watermarked/Сн 1-6.mp4"],
