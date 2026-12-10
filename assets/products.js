@@ -827,6 +827,11 @@ var PRODUCTS = {
         longDescription:"",
         added:"2026-11-19",
         specs:{"Розмір":"40","Матеріал":"Шкіра, хутро","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+    "Гг-3": { dept:"shoes", category:"Взуття", brand:"Golden Goose", name:"Super-Star in silver glitter with ice-gray star and inserts", price:"5700 грн", code:"C-19007",
+        images:["content/watermarked/Гг 3-1.jpg","content/watermarked/Гг 3-2.jpg","content/watermarked/Гг 3-3.jpg","content/watermarked/Гг 3-4.jpg","content/watermarked/Гг 3-5.jpg","content/watermarked/Гг 3-6.jpg","content/watermarked/Гг 3-7.jpg","content/watermarked/Гг 3-8.jpg","content/watermarked/Гг 3-9.jpg"], video:null,
+        description:"Виконані з замші та блисківок, є декоративні металеві люверси. Внутрішня частина включно з устілкою виконані у шкірі з м'яким амортизаційним шаром для підвищеного комфорту, також всередині є текстильні елементи. Підошва виконана зі зносостійкої гуми з ефектом \"dirty look\". Виробник на бірці - Italy. Фактичний виробник - Китай. Комплектується у фірмовій крафтовій коробці з буклетами та пакетом.",
+        added:"2026-12-10",
+        specs:{"Розмір":"36 - 41","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
     "Мм-1": { dept:"bags", category:"Сумки", brand:"Miu Miu", name:"Wander Matelassé Hobo Bag", price:"5300 грн", code:"44335",
         images:["content/watermarked/Мм 1-1.jpg","content/watermarked/Мм 1-2.jpg","content/watermarked/Мм 1-3.jpg","content/watermarked/Мм 1-4.jpg","content/watermarked/Мм 1-5.jpg"], video:"content/watermarked/Мм 1-6.mp4", videos:["content/watermarked/Мм 1-6.mp4"],
