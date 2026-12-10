@@ -236,6 +236,11 @@ var PRODUCTS = {
         description:"Повний комплект Вкладка crm “⭐️PREMIUM Louis Vuitton”. Сумка Louis Vuitton Felicie Pochette Monogram. Матеріал — шкіра. Розмір — 21х12х3. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-08",
         specs:{"Розмір":"21х12х3","Матеріал":"Шкіра","Фурнітура":"Уточнювати у менеджера"} },
+    "Лв-35": { dept:"bags", category:"Сумки", brand:"Louis Vuitton", name:"Alpha Messenger", price:"5800 грн", code:"0414",
+        images:["content/watermarked/Лв 35-1.jpg","content/watermarked/Лв 35-2.jpg"], video:null,
+        description:"Повний комплект Вкладка crm “⭐️PREMIUM Чоловічі”. Сумка Louis Vuitton Alpha Messenger. Матеріал — шкіра. Розмір — 23x15. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-10",
+        specs:{"Розмір":"23x15","Матеріал":"Шкіра","Фурнітура":"Уточнювати у менеджера"} },
 
     "Бл-1": { dept:"bags", category:"Сумки", brand:"Balenciaga", name:"Le City Suede Bag Chocolate Brown", price:"6800 грн", code:"3871",
         images:["content/watermarked/Бл 1-1.jpg","content/watermarked/Бл 1-2.jpg","content/watermarked/Бл 1-3.jpg"], video:"content/watermarked/Бл 1-4.mp4",
