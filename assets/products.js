@@ -561,6 +561,11 @@ var PRODUCTS = {
         description:"Повний комплект Вкладка crm “⭐️PREMIUM Chanel” ДОДАТКОВІ ФОТО. Сумка Chanel 25 Small. Матеріал — шкіра. Розмір — 22x20. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-03",
         specs:{"Розмір":"22x20","Матеріал":"Шкіра","Фурнітура":"Уточнювати у менеджера"} },
+    "Ш-53": { dept:"bags", category:"Сумки", brand:"Chanel", name:"Large Vanity with Chain", price:"6600 грн", code:"8527",
+        images:["content/watermarked/Ш 53-1.jpg","content/watermarked/Ш 53-2.jpg","content/watermarked/Ш 53-3.jpg","content/watermarked/Ш 53-4.jpg","content/watermarked/Ш 53-5.jpg"], video:"content/watermarked/Ш 53-6.mp4", videos:["content/watermarked/Ш 53-6.mp4"],
+        description:"Grained Calfskin. Сумка Chanel Large Vanity Chain. Матеріал — шкіра/замша. Розмір — 29/16/6. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-11",
+        specs:{"Розмір":"29/16/6","Матеріал":"Шкіра/замша","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
     "Д-1": { dept:"bags", category:"Сумки", brand:"Dior", name:"Saddle Bag Toile de Jouy Pink", price:"6200 грн", code:"6391",
         images:["content/watermarked/Д 1-1.jpg","content/watermarked/Д 1-2.jpg","content/watermarked/Д 1-3.jpg"], video:"content/watermarked/Д 1-4.mp4",
