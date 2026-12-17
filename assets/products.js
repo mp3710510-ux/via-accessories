@@ -571,6 +571,11 @@ var PRODUCTS = {
         description:"Сумка Chanel Classic Flap Caviar. Матеріал — шкіра. Розмір — 25/15. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-14",
         specs:{"Розмір":"25/15","Матеріал":"Шкіра","Колір":"Burgundy","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+    "Ш-55": { dept:"bags", category:"Сумки", brand:"Chanel", name:"Classic Flap Top Handle Caviar Milk with Gold", price:"5300 грн", code:"7960",
+        images:["content/watermarked/Ш 55-1.jpg"], video:"content/watermarked/Ш 55-2.mp4", videos:["content/watermarked/Ш 55-2.mp4"],
+        description:"Сумка Chanel Classic Flap Top Handle Caviar. Матеріал — шкіра. Розмір — 20х12. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-17",
+        specs:{"Розмір":"20х12","Матеріал":"Шкіра","Колір":"Milk","Фурнітура":"Уточнювати у менеджера"} },
 
     "Д-1": { dept:"bags", category:"Сумки", brand:"Dior", name:"Saddle Bag Toile de Jouy Pink", price:"6200 грн", code:"6391",
         images:["content/watermarked/Д 1-1.jpg","content/watermarked/Д 1-2.jpg","content/watermarked/Д 1-3.jpg"], video:"content/watermarked/Д 1-4.mp4",
