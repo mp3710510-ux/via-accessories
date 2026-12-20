@@ -1060,6 +1060,12 @@ var PRODUCTS = {
         added:"2026-12-08",
         specs:{"Розмір":"27х18х7","Матеріал":"Шкіра","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
+    "Нм-1": { dept:"shoes", category:"Взуття", brand:"Numeris", name:"Atelier Denim Grafit", price:"4400 грн", code:"C-37004",
+        images:["content/watermarked/Нм 1-1.jpg","content/watermarked/Нм 1-2.jpg","content/watermarked/Нм 1-3.jpg","content/watermarked/Нм 1-4.jpg","content/watermarked/Нм 1-5.jpg","content/watermarked/Нм 1-6.jpg","content/watermarked/Нм 1-7.jpg","content/watermarked/Нм 1-8.jpg","content/watermarked/Нм 1-9.jpg"], video:null,
+        description:"Виконані з щільного деніму та шкіри. Повністю прострочені. Всередині текстильна підкладка та пружна устілка. Підошва виконана з піноматеріалу EVA, протектор - зносостійка гума. Фактичний виробник - Китай. Небрендова біла коробка та пильовик.",
+        added:"2026-12-20",
+        specs:{"Розмір":"36 - 45","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+
 };
 
 /* ===== Допоміжні функції ===== */
