@@ -251,6 +251,11 @@ var PRODUCTS = {
         description:"Новинка. Сумка Louis Vuitton Capucines Croco. Матеріал — шкіра. Розмір — 29х16. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-17",
         specs:{"Розмір":"29х16","Матеріал":"Шкіра","Колір":"Bordo","Фурнітура":"Уточнювати у менеджера"} },
+    "Лв-40": { dept:"bags", category:"Сумки", brand:"Louis Vuitton", name:"Alma BB Monogram Canvas", price:"5600 грн", code:"76838",
+        images:["content/watermarked/Лв 40-1.jpg"], video:null,
+        description:"Повний комплект Вкладка crm “⭐️PREMIUM Louis Vuitton” ДОДАТКОВІ ФОТО. Сумка Louis Vuitton Alma BB Monogram. Матеріал — шкіра / канва. Розмір — 24x17x11. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-21",
+        specs:{"Розмір":"24x17x11","Матеріал":"Шкіра / канва","Фурнітура":"Уточнювати у менеджера"} },
 
     "Бл-1": { dept:"bags", category:"Сумки", brand:"Balenciaga", name:"Le City Suede Bag Chocolate Brown", price:"6800 грн", code:"3871",
         images:["content/watermarked/Бл 1-1.jpg","content/watermarked/Бл 1-2.jpg","content/watermarked/Бл 1-3.jpg"], video:"content/watermarked/Бл 1-4.mp4",
