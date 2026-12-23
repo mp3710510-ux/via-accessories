@@ -999,6 +999,11 @@ var PRODUCTS = {
         description:"Сумка Gucci. Матеріал — шкіра. Розмір — 18/10. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-23",
         specs:{"Розмір":"18/10","Матеріал":"Шкіра","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+    "Гч-5": { dept:"bags", category:"Сумки", brand:"Gucci", name:"Сумка", price:"5300 грн", code:"4244",
+        images:["content/watermarked/Гч 5-1.jpg","content/watermarked/Гч 5-2.jpg","content/watermarked/Гч 5-3.jpg"], video:"content/watermarked/Гч 5-4.mp4", videos:["content/watermarked/Гч 5-4.mp4","content/watermarked/Гч 5-5.mp4"],
+        description:"Сумка Gucci. Матеріал — текстиль та шкіра. Розмір — 25/17/9. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-23",
+        specs:{"Розмір":"25/17/9","Матеріал":"Текстиль та шкіра","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
     "Тф-1": { dept:"eyewear", category:"Окуляри", brand:"Tom Ford", name:"Окуляри", price:"3500 грн", code:"4132",
         images:["content/watermarked/Тф 1-1.jpg","content/watermarked/Тф 1-2.jpg","content/watermarked/Тф 1-3.jpg","content/watermarked/Тф 1-4.jpg","content/watermarked/Тф 1-5.jpg"], video:null,
