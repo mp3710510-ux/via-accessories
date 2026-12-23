@@ -271,6 +271,11 @@ var PRODUCTS = {
         description:"Повний комплект Вкладка crm “⭐️PREMIUM Louis Vuitton” ДОДАТКОВІ ФОТО. Сумка Louis Vuitton Speedy 30. Матеріал — джинс / шкіра. Розмір — 30 см. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-21",
         specs:{"Розмір":"30 см","Матеріал":"Джинс / шкіра","Фурнітура":"Уточнювати у менеджера"} },
+    "Лв-42": { dept:"bags", category:"Сумки", brand:"Louis Vuitton", name:"Pochette Metis East West Greige", price:"5400 грн", code:"7403",
+        images:["content/watermarked/Лв 42-1.jpg"], video:"content/watermarked/Лв 42-2.mp4", videos:["content/watermarked/Лв 42-2.mp4"],
+        description:"Сумка Louis Vuitton Pochette Metis East West Greige. Матеріал — шкіра. Розмір — 24x18. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-23",
+        specs:{"Розмір":"24x18","Матеріал":"Шкіра","Фурнітура":"Уточнювати у менеджера"} },
 
     "Бл-1": { dept:"bags", category:"Сумки", brand:"Balenciaga", name:"Le City Suede Bag Chocolate Brown", price:"6800 грн", code:"3871",
         images:["content/watermarked/Бл 1-1.jpg","content/watermarked/Бл 1-2.jpg","content/watermarked/Бл 1-3.jpg"], video:"content/watermarked/Бл 1-4.mp4",
