@@ -994,6 +994,11 @@ var PRODUCTS = {
         description:"❗️колір пакування рандомно. Червоний, зелений, синій",
         added:"2026-11-26",
         specs:{"Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+    "Гч-4": { dept:"bags", category:"Сумки", brand:"Gucci", name:"Сумка", price:"4400 грн", code:"None",
+        images:["content/watermarked/Гч 4-1.jpg","content/watermarked/Гч 4-2.jpg","content/watermarked/Гч 4-3.jpg","content/watermarked/Гч 4-4.jpg","content/watermarked/Гч 4-5.jpg","content/watermarked/Гч 4-6.jpg","content/watermarked/Гч 4-7.jpg"], video:"content/watermarked/Гч 4-8.mp4", videos:["content/watermarked/Гч 4-8.mp4"],
+        description:"Сумка Gucci. Матеріал — шкіра. Розмір — 18/10. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-23",
+        specs:{"Розмір":"18/10","Матеріал":"Шкіра","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
 
     "Тф-1": { dept:"eyewear", category:"Окуляри", brand:"Tom Ford", name:"Окуляри", price:"3500 грн", code:"4132",
         images:["content/watermarked/Тф 1-1.jpg","content/watermarked/Тф 1-2.jpg","content/watermarked/Тф 1-3.jpg","content/watermarked/Тф 1-4.jpg","content/watermarked/Тф 1-5.jpg"], video:null,
