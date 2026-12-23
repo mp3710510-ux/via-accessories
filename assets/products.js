@@ -875,6 +875,11 @@ var PRODUCTS = {
         description:"Сумка Hermès Kelly Sellier. Матеріал — шкіра Doblis Suede матова. Розмір — 25/19. У комплекті — фірмове пакування. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-14",
         specs:{"Розмір":"25/19","Матеріал":"Шкіра Doblis Suede матова","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+    "Н-27": { dept:"bags", category:"Сумки", brand:"Hermès", name:"Constance 26 Bag in Etoupe with Gold", price:"5600 грн", code:"3477",
+        images:["content/watermarked/Н 27-1.jpg"], video:null,
+        description:"Новинка. Сумка Hermès Constance 26 Etoupe. Матеріал — шкіра. Розмір — 26х14. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-23",
+        specs:{"Розмір":"26х14","Матеріал":"Шкіра","Колір":"Etoupe","Фурнітура":"Уточнювати у менеджера"} },
 
     "Лп-1": { dept:"bags", category:"Сумки", brand:"Loro Piana", name:"Extra Pocket 23 in Smooth Leather Chocolate Brown", price:"4700 грн", code:"3213",
         images:["content/watermarked/Лп 1-1.jpg","content/watermarked/Лп 1-2.jpg","content/watermarked/Лп 1-3.jpg"], video:"content/watermarked/Лп 1-4.mp4",
