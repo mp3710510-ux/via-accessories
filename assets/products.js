@@ -1197,6 +1197,12 @@ var PRODUCTS = {
         added:"2026-12-20",
         specs:{"Розмір":"30x13x10","Матеріал":"Канва / шкіра","Фурнітура":"Уточнювати у менеджера"} },
 
+    "Уг-2": { dept:"shoes", category:"Взуття", brand:"UGG", name:"Classic Ultra Mini Platform Light Blue", price:"4700 грн", code:"C-28015",
+        images:["content/watermarked/Уг 2-1.jpg","content/watermarked/Уг 2-2.jpg","content/watermarked/Уг 2-3.jpg","content/watermarked/Уг 2-4.jpg","content/watermarked/Уг 2-5.jpg","content/watermarked/Уг 2-6.jpg","content/watermarked/Уг 2-7.jpg","content/watermarked/Уг 2-8.jpg","content/watermarked/Уг 2-9.jpg"], video:null,
+        description:"Виконані із замші. Повністю прострочені. Всередині — щільна овчина, яка добре утримує тепло. Підошва з піноматеріалу EVA, протектор – зносостійка гума. Виробник на бірці - Vietnam. Фактичний виробник - Китай. Фірмова крафтова коробка та папір UGG.",
+        added:"2026-12-24",
+        specs:{"Розмір":"36 - 41","Колір":"Light Blue","Комплект":"Повний комплект","Фурнітура":"Уточнювати у менеджера"} },
+
 };
 
 /* ===== Допоміжні функції ===== */
