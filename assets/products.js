@@ -1117,6 +1117,11 @@ var PRODUCTS = {
         description:"Сумка Saint Laurent Calypso Envelope Chain. Матеріал — шкіра. Розмір — 27х17. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
         added:"2026-12-22",
         specs:{"Розмір":"27х17","Матеріал":"Шкіра","Фурнітура":"Уточнювати у менеджера"} },
+    "Сл-8": { dept:"accessories", category:"Аксесуари", brand:"Saint Laurent", name:"YSL Envelope Wallet Black/ Silver", price:"2950 грн", code:"0074",
+        images:["content/watermarked/Сл 8-1.jpg","content/watermarked/Сл 8-2.jpg"], video:null,
+        description:"Новинка. Гаманець Saint Laurent YSL Envelope. Матеріал — шкіра. Розмір — 19x10,5. Кожна позиція проходить перевірку якості перед відправкою. Доставка по Україні та Європі. Якщо є питання або потрібно щось уточнити — пишіть у Telegram @via_manager або телефонуйте +38 073 862 41 36.",
+        added:"2026-12-27",
+        specs:{"Розмір":"19x10,5","Матеріал":"Шкіра","Колір":"Black/ Silver","Фурнітура":"Уточнювати у менеджера"} },
 
     "Рл-1": { dept:"watches", category:"Годинники", brand:"Rolex", name:"Годинник", price:"5800 грн", code:"9164",
         images:["content/watermarked/Рл 1-1.jpg","content/watermarked/Рл 1-2.jpg","content/watermarked/Рл 1-3.jpg","content/watermarked/Рл 1-4.jpg","content/watermarked/Рл 1-5.jpg"], video:"content/watermarked/Рл 1-6.mp4", videos:["content/watermarked/Рл 1-6.mp4"],
